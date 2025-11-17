@@ -1,0 +1,22 @@
+body {
+  font-family: Garamond, sans-serif;
+  background-color: aliceblue;
+  color: darkblue;
+  text-align: center;
+  padding: 20px;
+}
+
+footer{
+    font-size: 12px;
+    margin: 30px auto;
+    color: darkslateblue;
+    padding: 20px;
+}
+
+.story-box {
+  font-family: Garamond, sans-serif;
+  background-color: aliceblue;
+  color: darkblue;
+  text-align: center;
+  padding: 20px;
+}
